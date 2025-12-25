@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **ramandawega29-ship-it/ramandawega29-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -13,4 +12,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: call on github
 - 😄 Pronouns: ... yeahh
 - ⚡ Fun fact: iam oke
--->
+
